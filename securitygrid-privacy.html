@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy for SecurityGrid</title>
+<style>
+body { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font: 1rem/1.6 system-ui, sans-serif; color: #263238; background: #fff; }
+h1 { line-height: 1.2; }
+h2 { margin-top: 2rem; }
+a { color: #00697a; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #b0bec5; padding: .5rem; text-align: left; vertical-align: top; }
+@media (prefers-color-scheme: dark) { body { color: #eceff1; background: #1c2529; } a { color: #80deea; } th, td { border-color: #546e7a; } }
+</style>
+</head>
+<body>
+<h1>Privacy policy for SecurityGrid</h1>
+<p><strong>Developer:</strong> WU5 Apps<br>
+<strong>Contact:</strong> <a href="mailto:support@wu5.org">support@wu5.org</a><br>
+<strong>Effective date:</strong> December 31, 2026</p>
+<h2>Summary</h2>
+<p>SecurityGrid does not send personal data to the developer. The only exception is a log that you send yourself by email. The app has no account, no ads and no analytics.</p>
+<h2>Camera of your device</h2>
+<p>The app can use the front camera of your device to find out if a person is there. This function is off until you turn it on in the settings and give the camera permission.</p>
+<ul>
+<li>The app examines small images from the front camera for motion and, if you select it, for faces.</li>
+<li>It does this only in the memory of your device.</li>
+<li>It does not save the images and it does not send them.</li>
+<li>It finds only that a face is there. It does not identify a person, and it does not make or keep biometric data.</li>
+<li>While this function is on, the camera is also in use when the app has turned the screen off. Android shows a notification and a camera indicator.</li>
+<li>The camera stops when you go to a different app, open the settings or the recordings, or turn the screen off with the power button.</li>
+</ul>
+<p>To stop this use, clear "Detect motion with the front camera" or remove the camera permission.</p>
+<h2>Video from your network cameras</h2>
+<p>The app connects directly to the addresses that you enter. The video and the sound go from your camera or recorder to your device. They do not go through a server of the developer.</p>
+<p>An <code>rtsps://</code> address uses TLS encryption. An <code>rtsp://</code> address does not encrypt the video. Use it only in a network that you trust.</p>
+<p>If you turn on the PTZ buttons or use "Find ONVIF cameras", the app also sends ONVIF messages in your network. These messages use HTTP. They contain your user name and a code that the app makes from your password, but not the password itself.</p>
+<h2>Recordings and photos</h2>
+<p>The app records only if you turn it on or touch the record button. It saves the videos and photos in the folder that you select on your device. It does not send them. Other apps with access to this folder can open them. You decide if the app records the sound. Obey the laws of your country for the recording of persons and conversations.</p>
+<ul>
+<li>For automatic recordings, you select a maximum size. The app then deletes its oldest automatic recordings.</li>
+<li>The app does not delete your manual recordings and photos. You can delete them in the app or in the folder.</li>
+<li>The app saves the times when a camera saw motion in its private storage. The timeline shows them. The app does not send them.</li>
+<li>If you remove the app, the recordings stay in the folder.</li>
+</ul>
+<h2>Debug log</h2>
+<p>"Enable debug" is off by default. While it is on, the app writes a technical log in its private storage. It contains the model of your device, the Android version, the settings, the video formats, the errors and the times. The app removes the camera addresses, the user names and the passwords before it writes the log.</p>
+<p>The app does not send the log itself. If you touch "Email the log", your email app opens. You can read the log, and you decide if you send it. The developer then receives your email address and the log, uses them only to help you, and deletes them when the problem is solved. To delete the log on the device, turn off "Enable debug" and touch <strong>Save</strong>.</p>
+<h2>Data on your device</h2>
+<p>The app keeps your settings in its private storage on the device. These include the camera addresses, the user names and the passwords in them, and the fingerprints of the certificates that you accept.</p>
+<ul>
+<li>The app sends a user name and a password only to the camera address that contains them.</li>
+<li>The app does not encrypt these settings itself. Android keeps other apps out of this storage.</li>
+<li>The app excludes the settings from Android backups and device transfers.</li>
+<li>To delete all data, clear the storage of the app in the Android settings, or remove the app.</li>
+</ul>
+<h2>Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Use</th></tr>
+<tr><td>Internet</td><td>To connect to your cameras</td></tr>
+<tr><td>Network state</td><td>To know if the device has a network connection</td></tr>
+<tr><td>Camera</td><td>To find motion and faces (optional)</td></tr>
+<tr><td>Foreground service, camera</td><td>To continue this while the screen is off (optional)</td></tr>
+<tr><td>Notifications</td><td>To show that the front camera is in use (optional)</td></tr>
+<tr><td>Google Play license check</td><td>Google Play adds it. The app asks Google Play if you installed the app from there</td></tr>
+<tr><td>Prevent sleep, turn the screen on</td><td>To keep the detection in operation and to turn the screen on again</td></tr>
+</table>
+<h2>Children</h2>
+<p>The app is not made for children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new text and its date will be at this address.</p>
+</body>
+</html>
